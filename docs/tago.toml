@@ -1,0 +1,10 @@
+title       = "jobstreetvn"
+baseURL     = "https://jobstreetvn-cli.tamnd.com/"
+description = "A command line for jobstreetvn."
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/jobstreetvn-cli"
